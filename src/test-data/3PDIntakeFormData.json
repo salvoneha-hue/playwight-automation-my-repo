@@ -1,0 +1,59 @@
+﻿{
+  "msaformsubmission": {
+    "url": "https://deloitteimmigration--qa--c.sandbox.vf.force.com/flow/runtime.apexp?flowDevName=IMMG_3PDIntakeForm&flowVersionId=301FZ00000K1Rib",
+    "role": "Test Role",
+    "searchText": "1qe0a",
+    "clientName": "1qe0a",
+    "clientType": "Subsidiary Client",
+    "agreementType": "Master Services Agreement (",
+    "isUrgent": "No",
+    "filePath": "D:\\Users\\nehakumari27\\OneDrive - Deloitte (O365D)\\Doc from local system\\Test doc\\Test doc pdf.pdf",
+    "successMessage": "Your submission was successful"
+  },
+  "consentformsubmission": {
+    "url": "https://deloitteimmigration--qa--c.sandbox.vf.force.com/flow/runtime.apexp?flowDevName=IMMG_3PDIntakeForm&flowVersionId=301FZ00000K1Rib",
+    "role": "test",
+    "searchText": "b",
+    "clientName": "1NrBB",
+    "clientType": "Subsidiary Client",
+    "agreementType": "Consent",
+    "isUrgent": "No",
+    "consent1": "No",
+    "consent2": "No",
+    "firstName": "Test",
+    "lastName": "Test",
+    "contactSearch": "nehakumari27",
+    "contactEmail": "nehakumari27@deloitte.com",
+    "filePath": "D:\\Users\\nehakumari27\\OneDrive - Deloitte (O365D)\\Doc from local system\\Test doc\\Test doc pdf.pdf",
+    "successMessage": "Your submission was successful"
+  },
+  "SOWformsubmission": {
+    "url": "https://deloitteimmigration--qa--c.sandbox.vf.force.com/flow/runtime.apexp?flowDevName=IMMG_3PDIntakeForm&flowVersionId=301FZ00000K1Rib",
+    "role": "test",
+    "searchText": "c",
+    "clientName": "0HD8c",
+    "clientType": "Subsidiary Client",
+    "agreementType": "SOW with Consent Rider",
+    "isUrgent": "No",
+    "date": "3",
+    "filePath": "D:\\Users\\nehakumari27\\OneDrive - Deloitte (O365D)\\Doc from local system\\Test doc\\Test doc pdf.pdf",
+    "successMessageSOW": "Your submission was successful. The SOW with Consent Rider Record # is SOWC-",
+    "successMessageConsent": "Your submission was successful. The Consent Record # is LET-"
+  },
+  "contractformsubmission": {
+    "url": "https://deloitteimmigration--qa--c.sandbox.vf.force.com/flow/runtime.apexp?flowDevName=IMMG_3PDIntakeForm&flowVersionId=301FZ00000K1Rib",
+    "role": "test",
+    "searchText": "a",
+    "clientName": "1Xa4X",
+    "clientType": "Subsidiary Client",
+    "agreementType": "Current Engagement Contract (",
+    "isUrgent": "No",
+    "date": "5",
+    "filePath": "D:\\Users\\nehakumari27\\OneDrive - Deloitte (O365D)\\Doc from local system\\Test doc\\Test doc pdf.pdf",
+    "successMessage": "Your submission was successful"
+  },
+  "fileUpload": {
+    "filePath": "D:\\Users\\nehakumari27\\OneDrive - Deloitte (O365D)\\Doc from local system\\Test doc\\Test doc pdf.pdf",
+    "successMessage": "1 file(s) uploaded successfully!"
+  }
+}

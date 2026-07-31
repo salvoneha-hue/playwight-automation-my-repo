@@ -1,0 +1,19 @@
+{
+  "list_view_name": {
+    "US Outbound - Open cases": "US Outbound - Open cases",
+    "General Inquiries": "US Outbound - General Inquiries",
+    "Master Case List": "US Outbound  -Master case list (all)",
+    "All": "All",
+    "Closed Inquiries": "Closed Inquiries",
+    "GVD - US Outbound": "Automation-GVD US Outbound-Dont Edit",
+    "consultRequired": "US Outbound - Consult required"
+  },
+  "recordTypes": {
+    "gvdOutbound": "GVD – US Outbound Record"
+  },
+  "urls": {
+    "homeUrl": "https://deloitteimmigration--qa.sandbox.lightning.force.com/lightning/page/home",
+    "oldUrl": "https://deloitteimmigration--qa--c.sandbox.vf.force.com/apex/todnewCase?SA=US&cat=SGCI",
+    "newUrl": "https://deloitteimmigration--qa.sandbox.lightning.force.com/lightning/n/IXT_Mailbox_WebForm"
+  }
+}

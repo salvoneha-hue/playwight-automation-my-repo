@@ -1,0 +1,9 @@
+{
+  "patToken": "",
+  "_patInstructions": "Add your Azure DevOps Personal Access Token above. Get your PAT from: https://dev.azure.com/{organization}/_usersSettings/tokens",
+  "llmConfig": {
+    "extractorOptimizer": "codex-5.3",
+    "codeDevelopment": "claude-sonnet-4.6"
+  },
+  "_llmInstructions": "LLM Configuration - Do NOT modify unless you want to change model routing"
+}

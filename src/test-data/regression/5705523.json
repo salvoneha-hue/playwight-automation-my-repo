@@ -1,0 +1,224 @@
+{
+  "testPlanId": "5700446",
+  "suiteId": "5705523",
+  "testCases": [
+    {
+      "testCaseId": "5705730",
+      "title": "3PD_TC001 : 3PD intake form for Consent Letter",
+      "steps": [
+        {
+          "step": "Log into 3PD Intake form using link - https://deloitteimmigration--QA--c.sandbox.vf.force.com/apex/ThreePD_Intake_Form",
+          "expected": "User should be able to login and open the 3PD intake form successfully."
+        },
+        {
+          "step": "Fill in all the mandatory fields and select - Consent from the dropdown for *What type of document are you submitting? field",
+          "expected": "User should be able to fill in all the mandatory fields."
+        },
+        {
+          "step": "Click on submit button to submit the form",
+          "expected": "User should be able to hit the Submit button."
+        },
+        {
+          "step": "Consent record number will be displayed on the screen upon form submission",
+          "expected": "Consent record number should be displayed on the screen."
+        }
+      ]
+    },
+    {
+      "testCaseId": "5705731",
+      "title": "3PD_TC002 : Record creation and validation for Consent",
+      "steps": [
+        {
+          "step": "Login to salesforce",
+          "expected": "User should be able to login to salesforce successfully."
+        },
+        {
+          "step": "Navigate to Consent object",
+          "expected": "User should be able to navigate successfully to Consent Object."
+        },
+        {
+          "step": "Open the recently created consent record",
+          "expected": "User should be able to open the recently created consent record."
+        },
+        {
+          "step": "Validate under Engagement to Document Mapping section, Client projects section, record gets created once consent record gets created",
+          "expected": "User can see the record is created under the Engagement to Document Mapping section and Client projects section."
+        },
+        {
+          "step": "Validate under consent version section a doc gets created.Note: Related consent record can be linked under Consent letter # field in immigration record",
+          "expected": "User should be able to see the document under the content version related list and can link the consent record to the immigration record successfully."
+        }
+      ]
+    },
+    {
+      "testCaseId": "5705732",
+      "title": "3PD_TC003 : 3PD intake form for MSA",
+      "steps": [
+        {
+          "step": "Log into 3PD Intake form using link - https://deloitteimmigration--QA--c.sandbox.vf.force.com/apex/ThreePD_Intake_Form",
+          "expected": "User should be able to login and 3PD Intake form should be visible to the user."
+        },
+        {
+          "step": "Fill in all the mandatory fields and select - MSA from the dropdown for *What type of document are you submitting? field",
+          "expected": "User should be able to fill in all the mandatory fields."
+        },
+        {
+          "step": "Click on submit button to submit the form",
+          "expected": "User should be able to click on Submit button successfully."
+        },
+        {
+          "step": "MSA record number will be displayed on the screen upon form submission",
+          "expected": "MSA record number should be displayed on the screen after user submits the information."
+        }
+      ]
+    },
+    {
+      "testCaseId": "5705733",
+      "title": "3PD_TC004 : Record creation and validation for MSA",
+      "steps": [
+        {
+          "step": "Login to salesforce",
+          "expected": "User should be able to login successfully."
+        },
+        {
+          "step": "Navigate to MSA object",
+          "expected": "User should be able to navigate to MSA object."
+        },
+        {
+          "step": "Open the recently created MSA record",
+          "expected": "User should be able to open the MSA record."
+        },
+        {
+          "step": "Validate under Engagement to Document Mapping section, record gets created once MSA record gets created",
+          "expected": "User should be able to verify that the record gets created under the 'Engagement to Document Mapping section' post MSA record creation."
+        },
+        {
+          "step": "Note: Related MSA record can be linked under MSA # field in immigration record",
+          "expected": "User is able to link the MSA record to the immigration record successfully."
+        }
+      ]
+    },
+    {
+      "testCaseId": "5705734",
+      "title": "3PD_TC005 : 3PD intake form for SOW with consent rider",
+      "steps": [
+        {
+          "step": "Log into 3PD Intake form using link - https://deloitteimmigration--QA--c.sandbox.vf.force.com/apex/ThreePD_Intake_Form",
+          "expected": "User should be able to login and open the 3PD intake form successfully."
+        },
+        {
+          "step": "Fill in all the mandatory fields and select - SOW with consent rider from the dropdown for *What type of document are you submitting? field",
+          "expected": "User should be able to fill in all the mandatory fields."
+        },
+        {
+          "step": "Click on submit button to submit the form",
+          "expected": "User should be able to hit the Submit button."
+        },
+        {
+          "step": "SOW with consent rider record number will be displayed on the screen upon form submission",
+          "expected": "SOW with consent rider record number should be displayed on the screen."
+        }
+      ]
+    },
+    {
+      "testCaseId": "5705735",
+      "title": "3PD_TC006 : Record creation and validation for SOW with consent rider",
+      "steps": [
+        {
+          "step": "Login to salesforce",
+          "expected": "User should be able to login to salesforce successfully."
+        },
+        {
+          "step": "Navigate to SOW with consent rider object",
+          "expected": "User should be able to navigate successfully to SOW with consent rider Object."
+        },
+        {
+          "step": "Open the recently created SOW with consent rider record",
+          "expected": "User should be able to open the recently created SOW with consent rider record"
+        },
+        {
+          "step": "Validate under Engagement to Document Mapping section record gets created once SOW with consent rider record gets created",
+          "expected": "User can see the record is created under the Engagement to Document Mapping section."
+        },
+        {
+          "step": "Note: Related SOW with consent rider record can be linked under SOW with consent rider # field in immigration record",
+          "expected": "User can link the SOW with consent rider record the immigration record successfully."
+        }
+      ]
+    },
+    {
+      "testCaseId": "5705736",
+      "title": "3PD_TC007 : 3PD intake form for Current engagement Contract (E.g. SOW)",
+      "steps": [
+        {
+          "step": "Log into 3PD Intake form using link - https://deloitteimmigration--QA--c.sandbox.vf.force.com/apex/ThreePD_Intake_Form",
+          "expected": "User should be able to login and open the 3PD intake form successfully."
+        },
+        {
+          "step": "Fill in all the mandatory fields and select - Current engageent Contract (E.g. SOW) from the dropdown for *What type of document are you submitting? field",
+          "expected": "User should be able to fill in all the mandatory fields."
+        },
+        {
+          "step": "Click on submit button to submit the form",
+          "expected": "User should be able to hit the Submit button."
+        },
+        {
+          "step": "Current engagement Contract (E.g. SOW) record number will be displayed on the screen upon form submission",
+          "expected": "Current engagement Contract (E.g. SOW) record number should be displayed on the screen."
+        }
+      ]
+    },
+    {
+      "testCaseId": "5705737",
+      "title": "3PD_TC008 : Record creation and validation for Current engagement Contract (E.g. SOW)",
+      "steps": [
+        {
+          "step": "Login to salesforce",
+          "expected": "User should be able to login to salesforce successfully."
+        },
+        {
+          "step": "Navigate to Contract object",
+          "expected": "User should be able to navigate successfully to Contract Object."
+        },
+        {
+          "step": "Open the recently created Current engagement Contract (E.g. SOW) record",
+          "expected": "User should be able to open the recently created Current engagement Contract (E.g. SOW) record"
+        },
+        {
+          "step": "Validate under Engagement to Document Mapping section, record gets created once Current engagement Contract (E.g. SOW) record gets created",
+          "expected": "User can see the record is created under the Engagement to Document Mapping section."
+        },
+        {
+          "step": "Note: Related Current engagement Contract (E.g. SOW) record can be linked under CON # field in immigration record",
+          "expected": "User can link the Current engagement Contract (E.g. SOW) record to the immigration record successfully."
+        }
+      ]
+    },
+    {
+      "testCaseId": "5705738",
+      "title": "3PD_TC009 : Validation of 3PD search page",
+      "steps": [
+        {
+          "step": "Login to salesforce",
+          "expected": "Users should be able to login successfully"
+        },
+        {
+          "step": "Navigate to salesforce search Salesforce Home page",
+          "expected": "User should be able to navigate to salesforce home page."
+        },
+        {
+          "step": "Scroll down and click on 3PD search on the left pane.",
+          "expected": "User should be able to click and 3PD database search page should be displayed."
+        },
+        {
+          "step": "Enter the client name in Client Name lookup field and select the Type of 3PD from the dropdown and click on search button",
+          "expected": "User should be able to see the search results."
+        },
+        {
+          "step": "Export the search result by clicking on export button.",
+          "expected": "Search results should be exported in excel file."
+        }
+      ]
+    }
+  ]
+}

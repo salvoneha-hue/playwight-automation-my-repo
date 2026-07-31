@@ -1,0 +1,9 @@
+
+{
+  "uploadCIPBillingBAL": {
+    "validCSV": "D:\\Users\\nehakumari27\\OneDrive - Deloitte (O365D)\\Doc from local system\\Billing sample file\\CSV Files\\DLTLLP\\BAL_03062026.csv",
+    "invalidCSV": "D:\\Users\\nehakumari27\\OneDrive - Deloitte (O365D)\\Doc from local system\\Billing sample file\\invalid scenario\\BAL_03062026 1.csv",
+    "errorMessage": "The file you have attempted to upload is not in the correct format and therefore did not upload successfully.Some records failed validation. Please review the errors below and reupload the CSV file",
+    "errorMessage2": "The file format has to be in Lawfirm_MMDDYYYY.csv.Please correct and try again"
+  }
+}

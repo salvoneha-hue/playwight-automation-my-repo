@@ -1,0 +1,191 @@
+{
+  "requirementId": "6952381",
+  "testCases": [
+    {
+      "testCaseId": "7083876",
+      "title": "US1_TC003 : When Reverification Status = Closed, Case Closure Date auto‑populates with today’s date",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "When Reverification Status = Closed, Case Closure Date auto‑populates with today’s date",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7083878",
+      "title": "US1_TC004 : When Reverification Status changes from Closed to any other value: Case Closure Date is cleared",
+      "steps": [
+        {
+          "step": "Login to Salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "When Reverification Status changes from Closed to any other value: Case Closure Date is cleared",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7083761",
+      "title": "US1_TC002 : Verify the field is blank by default when a record is created",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Verify the field is blank by default when a record is created on I‑9 Reverification records",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7083895",
+      "title": "US1_TC005 : When Reverification Status changes from Closed to any other value: Appointment Type, Documents Uploaded, and Documents Uploaded Date are cleared.",
+      "steps": [
+        {
+          "step": "Login to Salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "When Reverification Status changes from Closed to any other value: Appointment Type, Documents Uploaded, and Documents Uploaded Date are cleared.",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7083935",
+      "title": "US1_TC007 : Verify Field history tracking must be enabled",
+      "steps": [
+        {
+          "step": "Login to Salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Navigate to Related Tab",
+          "expected": "User is able to navigate to Related Tab"
+        },
+        {
+          "step": "Navigate to Activity history and look for changes history available for any changes related to Case Closure Date field",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7083899",
+      "title": "US1_TC006 : Verify Case Cosure Date field is visible (read‑only) to users with I‑9 access",
+      "steps": [
+        {
+          "step": "Login to Salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Verify Case cCosure Date field is visible (read‑only) to users with I‑9 access",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7083749",
+      "title": "US1_TC001 : Verify a new Date field Case Closure Date exists on I‑9 Reverification records",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Validate that a new Date field Case Closure Date exists on I‑9 Reverification records",
+          "expected": "User is able to validate so"
+        }
+      ]
+    }
+  ]
+}

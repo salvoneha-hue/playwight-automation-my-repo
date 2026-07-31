@@ -1,0 +1,229 @@
+{
+  "requirementId": "6956817",
+  "testCases": [
+    {
+      "testCaseId": "7084681",
+      "title": "US4_TC003 : Appointment Type picklist field on I‑9 Reverification records is editable",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Validate that a below mentioned new field exists on I‑9 Reverification records and is editable Field name : Appointment Type having picklist values - UndecidedIn-Person AppointmentVirtual Appointment",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7084690",
+      "title": "US4_TC007 : Appointment Type picklist field on I9 Global Rotator records is editable",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select I9 Global Rotator : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Validate that a below mentioned new field exists on I9 Global Rotator records and is editable Field name : Appointment Type having picklist values - UndecidedIn-Person AppointmentVirtual Appointment",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7084691",
+      "title": "US4_TC008 : Verify Field history tracking must be enabled for Appointment Type picklist field - I9 Global Rotator record",
+      "steps": [
+        {
+          "step": "Login to Salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select I9 Global Rotator : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Navigate to Related Tab",
+          "expected": "User is able to navigate to Related Tab"
+        },
+        {
+          "step": "Navigate to Activity history and look for changes history available for any changes related to Appointment Type picklist field",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7084664",
+      "title": "US4_TC002 : Validate that Undecided is automatically selected for Appointment Type  field when a new I‑9 reverification record is created",
+      "steps": [
+        {
+          "step": "Pre-requisites : Crete new I9 rev record by using new button on list view page",
+          "expected": ""
+        },
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Click on New button and enter the relevant data for a new record creation",
+          "expected": "User is able to create the new record"
+        },
+        {
+          "step": "Validate that Undecided is automatically selected for Appointment Type field when a new I‑9 record is created",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7084659",
+      "title": "US4_TC001 : Create Appointment Type picklist field on I‑9 Reverification records",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Validate that a below mentioned new field exists on I‑9 Reverification records (i) Appointment Type having picklist values - UndecidedIn-Person AppointmentVirtual Appointment",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7084686",
+      "title": "US4_TC004 : Verify Field history tracking must be enabled for Appointment Type picklist field - I9 reverification page",
+      "steps": [
+        {
+          "step": "Login to Salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Navigate to Related Tab",
+          "expected": "User is able to navigate to Related Tab"
+        },
+        {
+          "step": "Navigate to Activity history and look for changes history available for any changes related to Appointment Type picklist field",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7084688",
+      "title": "US4_TC005 : Create Appointment Type picklist field on I‑9 GR records",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select I9 Global Rotator : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Validate that a below mentioned new field exists on I9 Global Rotator records (i) Appointment Type having picklist values - UndecidedIn-Person AppointmentVirtual Appointment",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7084689",
+      "title": "US4_TC006 : Validate that Undecided is automatically selected for Appointment Type  field when a new I9 Global Rotator  record is created",
+      "steps": [
+        {
+          "step": "Pre-requisites : Crete new I9 rev record by using new button on list view page",
+          "expected": ""
+        },
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select I9 Global Rotator : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Click on New button and enter the relevant data for a new record creation",
+          "expected": "User is able to create the new record"
+        },
+        {
+          "step": "Validate that Undecided is automatically selected for Appointment Type field when a new I‑9 record is created",
+          "expected": "User is able to validate so"
+        }
+      ]
+    }
+  ]
+}

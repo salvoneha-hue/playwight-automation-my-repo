@@ -1,0 +1,138 @@
+{
+  "root": true,
+  "parser": "@typescript-eslint/parser",
+  "plugins": ["@typescript-eslint", "import", "playwright"],
+  "extends": [
+    "eslint:recommended",
+    "plugin:@typescript-eslint/recommended"
+  ],
+
+  "ignorePatterns": [
+    "node_modules/",
+    "dist/",
+    "playwright-report/",
+    "test-results/",
+    "reports/"
+  ],
+
+  "env": {
+    "node": true,
+    "es2021": true
+  },
+
+  "rules": {
+    "@typescript-eslint/no-unused-vars": "warn",
+    "@typescript-eslint/no-explicit-any": "warn",
+    "@typescript-eslint/no-require-imports": "error",
+
+    "no-console": "off",
+    "import/no-duplicates": "error",
+
+    "playwright/no-wait-for-timeout": "warn",
+    "playwright/no-force-option": "warn",
+
+    "@typescript-eslint/explicit-member-accessibility": "off"
+  },
+
+  "overrides": [
+
+    {
+      "files": ["src/pages/**/*.ts"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "paths": [
+              {
+                "name": "@playwright/test",
+                "importNames": ["expect"],
+                "message": "Do not use expect inside Page classes. Use expect only in step definitions."
+              }
+            ]
+          }
+        ]
+      }
+    },
+
+    {
+      "files": [
+        "src/steps/**/*.ts",
+        "src/step_definitions/**/*.ts"
+      ],
+      "rules": {
+        "@typescript-eslint/no-unused-vars": "off",
+
+        "no-restricted-syntax": [
+          "warn",
+          {
+            "selector": "MemberExpression[property.name='waitForLoadState']",
+            "message": "Avoid using waitForLoadState in step files. Encapsulate waits in Page Objects."
+          }
+        ]
+      }
+    },
+    {
+  "files": ["src/test-data/**/*.ts"],
+  "rules": {
+    "no-restricted-syntax": [
+      "error",
+      {
+        "selector": "MemberExpression[object.name='process'][property.name='env']",
+        "message": "Test data should not access process.env directly. Use config files."
+      }
+    ]
+  }
+},
+    {
+      "files": ["src/flows/**/*.ts"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["@playwright/test"],
+                "message": "Flows should not import Playwright directly. Use Page Objects instead."
+              }
+            ]
+          }
+        ]
+      }
+    },
+
+    {
+      "files": [
+        "src/base/**/*.ts",
+        "src/core/**/*.ts"
+      ],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["../pages/**", "../../pages/**"],
+                "message": "Base/Core layers should not import Page classes. Keep them framework-agnostic."
+              }
+            ]
+          }
+        ]
+      }
+    },
+
+    {
+      "files": [
+        "src/utils/**/*.ts",
+        "src/support/**/*.ts",
+        "src/test-data/**/*.ts"
+      ],
+      "rules": {
+        "@typescript-eslint/no-explicit-any": "off",
+        "@typescript-eslint/no-unused-vars": "warn",
+        "playwright/no-wait-for-timeout": "off",
+        "import/no-duplicates": "off"
+      }
+    }
+
+  ]
+}

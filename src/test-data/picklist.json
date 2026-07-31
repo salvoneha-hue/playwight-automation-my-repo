@@ -1,0 +1,30 @@
+{
+  "Tell us more": {
+    "dependencies": [
+      {
+        "label": "I'm submitting on behalf of",
+        "value": "Myself and/or dependent(s)"
+      },
+      {
+        "label": "I have a question about",
+        "value": "Business International travel related inquiries"
+      }
+    ],
+    "expectedOptions": [
+      "--None--",
+      "U.S Passport Services",
+      "India Existing Visa Verification",
+      "Schengen Visa Travel",
+      "General Global Visa Desk Inquiry"
+    ]
+  },
+
+  "Some other picklist": {
+    "dependencies": [{ "label": "A", "value": "X" }],
+    "expectedOptions": ["One", "Two", "Three"]
+  }
+
+
+
+
+}

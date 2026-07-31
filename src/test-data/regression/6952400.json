@@ -1,0 +1,57 @@
+{
+  "requirementId": "6952400",
+  "testCases": [
+    {
+      "testCaseId": "7083974",
+      "title": "US02_TC001 : Validation of Removal of  Agent-related fields from I‑9 Reverification page layout",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Validation of Removal of Agent-related fields from I‑9 Reverification page layout mentioned below: LabelField API NameAgent Deloitte EmailAgent_Deloitte_Email__cAgent (Processor) Email (SAP)I9_Agent_Processor_Email__cAgent (Processor) EmailI9G_Agent_Processor_Email__cAgent (Processor) First Name (fr)I9G_Agent_Processor_First_Name__cAgent (Processor) Last NameI9G_Agent_Processor_Last_Name__cAgent (Processor) Name (SAP)I9G_Agent_Processor_Name__c",
+          "expected": "User is able to validate so"
+        }
+      ]
+    },
+    {
+      "testCaseId": "7083978",
+      "title": "US02_TC002 : Validation of Removal of Agent-related fields from I‑9 Global Rotators page layout",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select I9 Global Rotators: New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Validation of Removal of Agent-related fields from I‑9 Global Rotators page layout mentioned below: LabelField API NameAgent Deloitte EmailAgent_Deloitte_Email__cAgent (Processor) Email (SAP)I9_Agent_Processor_Email__cAgent (Processor) EmailI9G_Agent_Processor_Email__cAgent (Processor) First Name (fr)I9G_Agent_Processor_First_Name__cAgent (Processor) Last NameI9G_Agent_Processor_Last_Name__cAgent (Processor) Name (SAP)I9G_Agent_Processor_Name__c",
+          "expected": "User is able to validate so"
+        }
+      ]
+    }
+  ]
+}

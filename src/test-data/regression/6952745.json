@@ -1,0 +1,31 @@
+{
+  "requirementId": "6952745",
+  "testCases": [
+    {
+      "testCaseId": "7084019",
+      "title": "US03_TC001 : Validate the restriction Reverification Status picklist values in I‑9 Reverification record",
+      "steps": [
+        {
+          "step": "Login to salesforce with valid creds",
+          "expected": "User is able to login to salesforce successfully"
+        },
+        {
+          "step": "Navigate to I9 process object in lightning view",
+          "expected": "User is able to open I9 process object"
+        },
+        {
+          "step": "Select Reverification : New from the list view",
+          "expected": "User is displayed with list view page"
+        },
+        {
+          "step": "Open any record",
+          "expected": "User is able to open the record"
+        },
+        {
+          "step": "Validate the restriction Reverification Status picklist values in and below values are only visible (i) New (ii) Open (iii) Closed",
+          "expected": "User is able to validate so"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "TC-5788780": {
+    "requestor_type": "Myself and/or dependent(s)",
+    "category": "H-1B Cap Sponsorship",
+    "subcategory_1": "Status of case",
+    "inquiry_text": "Playwright GC case"
+  },
+  "TC-5823487": {
+    "requestor_type": "Myself and/or dependent(s)",
+    "category": "Green Card Sponsorship Initiation",
+    "subcategory_1": "Employment-Based Sponsorship",
+    "managerialExp": "No",
+    "inquiry_text": "TestCase 5823487"
+},
+"TC-UsOutboundTestData": {
+  "requestor_type": "Myself and/or dependent(s)",
+  "category": "Business International travel",
+  "subcategory_1": "General Global Visa Desk",
+  "permiso_online_assessment": "No",
+  "country_of_travel_1": "Argentina",
+  "country_of_travel_2": "Afghanistan",
+  "country_of_travel_3": "Austria",
+  "upcoming_travel_start_formatted": "Dec 18, 2026",
+  "upcoming_travel_end_formatted": "Dec 31, 2026",
+  "inquiry_text": "Test"
+},
+"TC-picklistvalue": {
+  "requestor_type": "Myself and/or dependent(s)",
+  "category": "Business International travel"
+},
+
+"TC-GreenCardSponsorship": {
+  "requestor_type": "Myself and/or dependent(s)",
+  "category": "Green Card Sponsorship",
+  "subcategory": "Employment-Based Sponsorship",
+  "yes_no_selection": "No",
+  "secondary_checkbox_selected": true,
+  "description": "test",
+  "confirm_submit": "Yes"
+}
+
+}
